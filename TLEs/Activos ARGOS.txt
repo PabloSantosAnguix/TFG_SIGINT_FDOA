@@ -1,0 +1,11 @@
+Argos satellites in operation
+Satellite Name	Launch Date	        Operational Status	       Abbreviation	Downlink Enabled
+METOP-B	        17 November 2012	Operational	                MB	        No
+METOP-C	        7 November 2018	        Operational	                MC	        Yes
+SARAL	        13 February 2013	Operational	                SR	        Yes
+Gazelle	        7 October 2022	        Operational		                        Yes
+Oceansat-3      26 November 2022        Operational                                     Yes
+NOAA-15	        13 May 1998	        Decommissioned June 2025	NK	        N/A
+NOAA-18	        20 May 2005	        Decommissioned June 2025	NN	        N/A
+NOAA-19	        6 February 2009	        Decommissioned June 2025	NP	        No
+ANGELS	        18 December 2019	Decommissioned (since 2024)	A1	        Yes
